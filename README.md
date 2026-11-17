@@ -1,36 +1,29 @@
-# Aperçu visuel LOGIRAZ — lire avant d'ouvrir `index.html`
+# LOGIRAZ — maquette du site vitrine
 
-## Ce que c'est
+Maquette interactive du site internet de **LOGIRAZ**, une entreprise de transport et de logistique, réalisée pendant mon stage (juillet – août 2026).
 
-Un **prototype cliquable** en HTML/CSS/JavaScript pur (aucun framework, aucune
-installation nécessaire) pour valider rapidement la direction visuelle du
-site avant de lancer la vraie construction. Ouvrir `index.html` dans
-n'importe quel navigateur pour le tester.
+L'objectif était de valider la direction visuelle et le parcours utilisateur avec le dirigeant avant de construire le site définitif.
 
-## Ce que ce n'est PAS
+**Voir la maquette en ligne :** https://idriss678.github.io/logiraz-preview/
 
-Ce fichier **n'est pas le site final** et ne doit jamais être mis en ligne
-tel quel. Ce n'est pas un livrable professionnel de production :
+## Contenu
 
-- Aucune interface d'édition pour le patron (tout est codé en dur)
-- Le formulaire de devis ne transmet aucune donnée réelle (simulation)
-- Une seule page technique avec des routes en JavaScript — mauvais pour le
-  référencement Google (pas de vraies URLs par page)
-- Toutes les images/polices sont encodées dans le fichier — pénalise la
-  vitesse de chargement
-- Pas d'hébergement, de nom de domaine, de certificat SSL
+- Page d'accueil avec présentation de l'entreprise
+- Pages Services, L'entreprise et Contact
+- Formulaire de demande de devis en plusieurs étapes, avec validation des champs
+- Navigation entre les pages en JavaScript, sans rechargement
+- Mise en page responsive (ordinateur et mobile)
 
-## Chiffres et coordonnées affichés dedans
+## Technique
 
-**Tous fictifs** : "1998", "42 véhicules", "3 200 m²", "01 23 45 67 89",
-"contact@logiraz.fr", "12 rue de la Logistique, 69000 Lyon",
-"Auvergne-Rhône-Alpes", certifications, témoignages clients, etc. Rien de
-tout ça n'est réel — c'est uniquement pour visualiser la mise en page avec
-du contenu crédible plutôt que du texte de remplissage type "Lorem ipsum".
+HTML, CSS et JavaScript, sans framework ni dépendance : il suffit d'ouvrir `index.html` dans un navigateur.
 
-## Prochaine étape
+| Fichier | Rôle |
+| --- | --- |
+| `index.html` | Structure des pages |
+| `styles.css` | Mise en forme et responsive |
+| `app.js` | Navigation entre les pages et formulaire de devis |
 
-Une fois la direction visuelle validée, la vraie construction se fait sous
-WordPress + Elementor + ACF (voir stratégie CMS dans les échanges du
-projet), avec le contenu réel du `Contenu-Site-LOGIRAZ.md` situé à la
-racine du projet.
+## À savoir
+
+Il s'agit d'une maquette de validation, pas du site en production. Les chiffres, coordonnées et témoignages affichés sont des contenus de démonstration, et le formulaire de devis n'envoie aucune donnée.
